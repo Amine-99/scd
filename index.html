@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCD - Location de Voitures de Qualité</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🚗 SCD location</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#vehicules">Véhicules</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reservation">Réservation</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2>Louez la Voiture de Vos Rêves</h2>
+                <p>Des véhicules de qualité pour tous vos déplacements</p>
+                <a href="#reservation" class="btn-primary">Réserver Maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="vehicules" class="vehicles-section">
+        <div class="container">
+            <h2 class="section-title">Notre Flotte de Véhicules</h2>
+            <p class="section-subtitle">Choisissez parmi notre sélection de voitures récentes et bien entretenues</p>
+            
+            <div class="vehicles-grid">
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <div class="image-placeholder economy"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Peugeot 208</h3>
+                        <p class="category">Économique</p>
+                        <ul class="specs">
+                            <li>👥 5 places</li>
+                            <li>🎒 2 bagages</li>
+                            <li>⚙️ Manuelle</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">350DH</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <div class="image-placeholder compact"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Renault Clio</h3>
+                        <p class="category">Compacte</p>
+                        <ul class="specs">
+                            <li>👥 5 places</li>
+                            <li>🎒 3 bagages</li>
+                            <li>⚙️ Automatique</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">450Dh</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="vehicle-card featured">
+                    <!-- <div class="badge">Populaire</div> -->
+                    <div class="vehicle-image">
+                        <div class="image-placeholder sedan"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Volkswagen Passat</h3>
+                        <p class="category">Berline</p>
+                        <ul class="specs">
+                            <li>👥 5 places</li>
+                            <li>🎒 4 bagages</li>
+                            <li>⚙️ Automatique</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">650Dh</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <div class="image-placeholder suv"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Peugeot 3008</h3>
+                        <p class="category">SUV</p>
+                        <ul class="specs">
+                            <li>👥 7 places</li>
+                            <li>🎒 5 bagages</li>
+                            <li>⚙️ Automatique</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">750Dh</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <div class="image-placeholder luxury"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Mercedes Classe C</h3>
+                        <p class="category">Luxe</p>
+                        <ul class="specs">
+                            <li>👥 5 places</li>
+                            <li>🎒 3 bagages</li>
+                            <li>⚙️ Automatique</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">950Dh</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <div class="image-placeholder van"></div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Renault Trafic</h3>
+                        <p class="category">Utilitaire</p>
+                        <ul class="specs">
+                            <li>👥 9 places</li>
+                            <li>🎒 8 bagages</li>
+                            <li>⚙️ Manuelle</li>
+                            <li>❄️ Climatisation</li>
+                        </ul>
+                        <div class="price">
+                            <span class="amount">850Dh</span>
+                            <span class="period">/jour</span>
+                        </div>
+                        <a href="#reservation" class="btn-secondary">Réserver</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Pourquoi Choisir AutoLoc ?</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✅</div>
+                    <h3>Véhicules Récents</h3>
+                    <p>Toute notre flotte est composée de véhicules de moins de 2 ans, garantissant confort et fiabilité.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3>Prix Transparents</h3>
+                    <p>Aucun frais caché. Le prix affiché inclut l'assurance et le kilométrage illimité.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Maintenance Régulière</h3>
+                    <p>Tous nos véhicules sont entretenus régulièrement par des professionnels certifiés.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📞</div>
+                    <h3>Support 24/7</h3>
+                    <p>Notre équipe est disponible jour et nuit pour répondre à toutes vos questions.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Livraison Gratuite</h3>
+                    <p>Livraison et récupération gratuites à votre domicile ou à l'aéroport.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⭐</div>
+                    <h3>Satisfaction Garantie</h3>
+                    <p>Plus de 5000 clients satisfaits nous font confiance chaque année.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="booking-section">
+        <div class="container">
+            <h2 class="section-title">Réservez Votre Véhicule</h2>
+            <p class="section-subtitle">Remplissez le formulaire ci-dessous pour réserver votre voiture</p>
+            
+            <form class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nom">Nom Complet</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="vehicule">Véhicule</label>
+                        <select id="vehicule" name="vehicule" required>
+                            <option value="">Sélectionnez un véhicule</option>
+                            <option value="peugeot208">Peugeot 208 - 350Dh/jour</option>
+                            <option value="clio">Renault Clio - 450Dh/jour</option>
+                            <option value="passat">Volkswagen Passat - 65Dh/jour</option>
+                            <option value="3008">Peugeot 3008 - 750Dh/jour</option>
+                            <option value="mercedes">Mercedes Classe C - 950Dh/jour</option>
+                            <option value="trafic">Renault Trafic - 850Dh/jour</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date-debut">Date de Début</label>
+                        <input type="date" id="date-debut" name="date-debut" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date-fin">Date de Fin</label>
+                        <input type="date" id="date-fin" name="date-fin" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="lieu">Lieu de Prise en Charge</label>
+                    <select id="lieu" name="lieu" required>
+                        <option value="">Choisissez un lieu</option>
+                        <option value="paris">Paris Centre</option>
+                        <option value="orly">Aéroport Orly</option>
+                        <option value="cdg">Aéroport Charles de Gaulle</option>
+                        <option value="lyon">Lyon</option>
+                        <option value="marseille">Marseille</option>
+                        <option value="domicile">À mon domicile (gratuit)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message (optionnel)</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary btn-large">Confirmer la Réservation</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contactez-Nous</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Adresse</h3>
+                    <p>123 Avenue ########<br>########</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Téléphone</h3>
+                    <p>+212000000<br>Disponible 24/7</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>contact@######<br>reservation@#######</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3>Horaires</h3>
+                    <p>Lundi - Dimanche<br>24h/24, 7j/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🚗 AutoLoc</h3>
+                    <p>Votre partenaire de confiance pour la location de véhicules en France.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#vehicules">Véhicules</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#reservation">Réservation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul> 
+                        <!-- <li><a href="#">Conditions Générales</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">FAQ</a></li> -->
+                        <li><a href="#">Assurance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Suivez-Nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <!-- <a href="#" class="social-link">Twitter</a> -->
+                        <a href="#" class="social-link">Instagram</a>
+                        <!-- <a href="#" class="social-link">LinkedIn</a> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 SCD location. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
